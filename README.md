@@ -1,2 +1,3 @@
 # Games
-Games I created using code. I'm not into graphics and models since the can be created with code.
+Games I created using code. I'm not into graphics and models since they can be created with code.
+No, none of these contains malware. If you get a Windows protected screen, that is because I make them into executables, and I am not a known publisher. (That's why it says 'Unknown Publisher') If you scan the file on Virustotal, it may say Trojan since the signature verification is missing, and in order to make one, it costs money. CyberSecurity engines may flag it since it has such a low reputation; it thinks it is suspicious. Some code looks like code malware authors use, which indicates a false positive, all because of the pattern. Such as loops, mouse inputs, keyboard handling, etc.
